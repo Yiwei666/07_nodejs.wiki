@@ -1,6 +1,6 @@
 以下是一个使用Node.js在Windows上输出"Hello, World!"的简单示例： 
 
-首先，确保您已经在Windows上安装了Node.js。您可以从Node.js官方网站（[https://nodejs.org）下载并安装适合您系统的最新版本。](https://nodejs.xn--org%29-894f803agungvfutf95oupdepat60jsnmjtxj3gyp9brjzakcc./)  
+首先，确保您已经在Windows上安装了Node.js。您可以从Node.js官方网站（[https://nodejs.org/en）下载并安装适合您系统的最新版本。](https://nodejs.org/en)  
 
 然后，打开任意文本编辑器（如Notepad++、Visual Studio Code等）并创建一个新文件，将以下代码复制粘贴到文件中： 
 
