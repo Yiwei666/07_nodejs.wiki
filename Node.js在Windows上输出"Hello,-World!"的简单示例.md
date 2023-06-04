@@ -6,7 +6,6 @@
 
 ```
 console.log("Hello, World!");  
-
 ```
 
 保存文件，并将其命名为hello.js（或任何您喜欢的名称），确保文件扩展名为.js。 
@@ -15,15 +14,14 @@ console.log("Hello, World!");
 
 ```
 cd C:\Users\YourUsername\Documents  
-
 ```
 然后，使用以下命令运行Node.js脚本： 
 
 
 ```
 node hello.js  
-
 ```
+
 您将在命令提示符或PowerShell中看到"Hello, World!"的输出。  
 
 这就是使用Node.js在Windows上完成"Hello, World!"输出的过程。您可以通过编写更复杂的脚本和使用其他Node.js功能来进一步扩展您的应用程序。  
