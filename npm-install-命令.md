@@ -17,6 +17,12 @@
 npm install -g pm2
 ```
 
+- 查看pm2版本
+
+```bash
+pm2 -v
+```
+
 进入包含 server.js 的项目目录。
 
 2. 使用 PM2 启动应用程序：
