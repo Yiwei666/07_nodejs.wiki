@@ -48,14 +48,13 @@ pm2 list
 
 你可以使用 PM2 提供的各种命令来查看和管理这些后台进程：
 
-```
+```bash
 pm2 list                               # 显示所有由 PM2 管理的应用程序的状态列表。
 pm2 stop <id|name>                     # 停止一个或多个应用程序。
 pm2 restart <id|name>                  # 重启一个或多个应用程序。
 pm2 delete <id|name>                   # 从 PM2 列表中删除一个或多个应用程序。
 pm2 logs <name>                        # 查看指定应用程序的输出日志。
 pm2 logs <app-name> --lines 1000       # 以通过 --lines 或 -n 选项指定想要查看的行数：
-
 ```
 
 
